@@ -1,0 +1,6 @@
+{
+  "name": "Lançamento de Curso - Empreendedorismo para Iniciantes",
+  "description": "Uma landing page de alto impacto, moderna e totalmente interativa para o lançamento de um curso focado em novos empreendedores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
